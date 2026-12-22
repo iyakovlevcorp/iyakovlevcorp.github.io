@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[3633,[],"ViewportBoundary"]
-3:I[3633,[],"MetadataBoundary"]
+2:I[3855,[],"ViewportBoundary"]
+3:I[3855,[],"MetadataBoundary"]
 4:"$Sreact.suspense"
-5:I[3700,[],"IconMark"]
-0:{"buildId":"ZfXa7IgmOGjLTPE9iTnCM","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Portfolio — Ivan Yakovlev"}],["$","meta","1",{"name":"description","content":"Product designer portfolio: UX/UI projects for Sber, Interfax, TradingView"}],["$","meta","2",{"name":"portfolio-revision","content":"c7ff5ca991339e118687755fae21e37a41557872"}],["$","link","3",{"rel":"icon","href":"/icon.png"}],["$","$L5","4",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}
+5:I[190,[],"IconMark"]
+0:{"buildId":"UWvHLU-M_CBhjFop2hDsg","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Portfolio — Ivan Yakovlev"}],["$","meta","1",{"name":"description","content":"Product designer portfolio: UX/UI projects for Sber, Interfax, TradingView"}],["$","meta","2",{"name":"portfolio-revision","content":"13a03855439bc536bec5b08e0d6afdc4f8e1effd"}],["$","link","3",{"rel":"icon","href":"/icon.png"}],["$","$L5","4",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}

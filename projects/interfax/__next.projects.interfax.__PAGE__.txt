@@ -1,9 +1,9 @@
 1:"$Sreact.fragment"
-2:I[8065,[],"ClientPageRoot"]
-3:I[507,["5","static/chunks/5-53702b0371fbc921.js","250","static/chunks/250-58fe605ba3077f5a.js","853","static/chunks/853-b4803439b8780939.js","507","static/chunks/507-69f52853ae9686d3.js","907","static/chunks/app/projects/interfax/page-1f016c24f25a64b9.js"],"default"]
-6:I[3633,[],"OutletBoundary"]
+2:I[1380,[],"ClientPageRoot"]
+3:I[3536,["235","static/chunks/235-ef3db922289fe97e.js","790","static/chunks/790-518f16d8b90e816e.js","494","static/chunks/494-4ffc7770689b30cc.js","155","static/chunks/155-2ca089789059d86f.js","907","static/chunks/app/projects/interfax/page-10be4a0b460f33cd.js"],"default"]
+6:I[3855,[],"OutletBoundary"]
 7:"$Sreact.suspense"
-0:{"buildId":"ZfXa7IgmOGjLTPE9iTnCM","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],null,["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"UWvHLU-M_CBhjFop2hDsg","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],null,["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
