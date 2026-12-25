@@ -1,11 +1,11 @@
 1:"$Sreact.fragment"
 2:I[1380,[],"ClientPageRoot"]
-3:I[4906,["235","static/chunks/235-ef3db922289fe97e.js","822","static/chunks/822-75d5f9238c0496be.js","311","static/chunks/311-fa47a6e2301b6c5d.js","509","static/chunks/509-fd5d5d2dee5df30d.js","293","static/chunks/293-bc59ccf9983a654d.js","155","static/chunks/155-cf5569dbb5788c5a.js","974","static/chunks/app/page-e8d3126830128081.js"],"default"]
+3:I[4906,["235","static/chunks/235-ef3db922289fe97e.js","822","static/chunks/822-75d5f9238c0496be.js","311","static/chunks/311-fa47a6e2301b6c5d.js","509","static/chunks/509-fd5d5d2dee5df30d.js","293","static/chunks/293-bc59ccf9983a654d.js","155","static/chunks/155-cf5569dbb5788c5a.js","974","static/chunks/app/page-b920b26b5a48abc7.js"],"default"]
 6:I[3855,[],"OutletBoundary"]
 7:"$Sreact.suspense"
 :HL["/_next/static/css/35c108c37bd5a6ea.css","style"]
 :HL["/_next/static/css/775b64d0ea0265af.css","style"]
-0:{"buildId":"2jdJGjtYaxRKzeuhPAVDo","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35c108c37bd5a6ea.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/775b64d0ea0265af.css","precedence":"next"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+0:{"buildId":"V_VZP_-FKvbEAOSfck5bP","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/35c108c37bd5a6ea.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/775b64d0ea0265af.css","precedence":"next"}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
 4:{}
 5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
 8:null
