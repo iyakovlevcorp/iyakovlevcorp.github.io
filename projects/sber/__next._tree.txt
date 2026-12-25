@@ -2,4 +2,5 @@
 :HL["/_next/static/css/7391b8ecb159cb94.css","style"]
 :HL["/_next/static/css/0ee62786487c84f4.css","style"]
 :HL["/_next/static/css/775b64d0ea0265af.css","style"]
-0:{"buildId":"y-RFcZrfkAvQZugWU5fHh","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"projects","paramType":null,"paramKey":"projects","hasRuntimePrefetch":false,"slots":{"children":{"name":"sber","paramType":null,"paramKey":"sber","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
+:HL["/_next/static/css/80af09e22574328a.css","style"]
+0:{"buildId":"2jdJGjtYaxRKzeuhPAVDo","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"projects","paramType":null,"paramKey":"projects","hasRuntimePrefetch":false,"slots":{"children":{"name":"sber","paramType":null,"paramKey":"sber","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
