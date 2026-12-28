@@ -1,4 +1,4 @@
 1:"$Sreact.fragment"
-2:I[5563,[],""]
-3:I[4167,[],""]
-0:{"buildId":"s9ZTP5STXNegItT5HOtEX","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
+2:I[1942,[],""]
+3:I[4748,[],""]
+0:{"buildId":"SOKRiZVJoJvWdqq6cRIlr","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
